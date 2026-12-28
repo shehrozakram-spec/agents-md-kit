@@ -49,6 +49,7 @@ It exits with 0 when the file is right, 1 when something needs fixing and 2 when
 
 An agent built a Next.js starter for us with "type check and build pass" as its definition of done. Both passed. Nobody
 could sign in, because the session code read a value that Auth.js doesn't provide with JWT sessions.
+Here's [the bug, the fix and a test that catches it](docs/authjs-session-null-jwt.md).
 
 Agents are good at meeting the definition you give them. So the template asks for more than a green build:
 
